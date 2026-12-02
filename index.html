@@ -1,0 +1,1094 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美女斗地主胱衣破解版_斗地主残局破解_美女角色牌局_棋牌游戏动态</title>
+<meta name="description" content="美女斗地主胱衣破解版提供斗地主残局破解、美女角色牌局、出牌策略与社区讨论，涵盖经典对局、残局挑战、牌型规则和最新版本动态，适合棋牌爱好者与斗地主玩家浏览参考。">
+<meta name="keywords" content="斗地主残局,美女角色牌局,斗地主破解,棋牌游戏动态,出牌策略">
+<style>
+:root{
+  --primary:#9b2c5d;
+  --primary-dark:#6f1d42;
+  --primary-light:#f5e6ee;
+  --accent:#e6a817;
+  --accent-soft:#fdf6e3;
+  --bg:#faf7f8;
+  --surface:#ffffff;
+  --surface-2:#f7f0f3;
+  --text:#2b1e24;
+  --muted:#7a6a72;
+  --border:#e6d9df;
+  --shadow-sm:0 1px 2px rgba(43,30,36,.06);
+  --shadow-md:0 4px 16px rgba(43,30,36,.08);
+  --shadow-lg:0 12px 32px rgba(43,30,36,.12);
+  --radius-sm:6px;
+  --radius:12px;
+  --radius-lg:18px;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --max-w:1360px;
+  --header-h:64px;
+  --notice-h:38px;
+  --sticky-offset:calc(var(--notice-h) + var(--header-h));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--sticky-offset) + 12px)}
+body{
+  font-family:var(--font);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--primary-dark);text-decoration:underline}
+img{display:block;max-width:100%;height:auto;object-fit:cover}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ----- 吸顶公告条 ----- */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  height:var(--notice-h);
+  background:linear-gradient(90deg,var(--primary-dark),var(--primary));
+  color:#fff;
+  display:flex;align-items:center;
+  font-size:13px;
+}
+.notice-inner{
+  max-width:var(--max-w);margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:10px;width:100%;
+  overflow:hidden;white-space:nowrap;
+}
+.notice-badge{
+  background:var(--accent);color:#2b1e24;
+  font-weight:700;font-size:11px;letter-spacing:.5px;
+  padding:2px 8px;border-radius:20px;flex-shrink:0;
+}
+.notice-inner .notice-text{overflow:hidden;text-overflow:ellipsis}
+.notice-inner .notice-text a{color:#ffe9b0}
+.notice-inner .notice-text a:hover{color:#fff}
+
+/* ----- 吸顶页头 ----- */
+.site-header{
+  position:sticky;top:var(--notice-h);z-index:55;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);
+  height:var(--header-h);
+}
+.header-inner{
+  max-width:var(--max-w);margin:0 auto;padding:0 20px;
+  height:100%;display:flex;align-items:center;gap:28px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand-logo{width:36px;height:36px;flex-shrink:0}
+.brand-name{font-size:17px;font-weight:800;color:var(--primary-dark);letter-spacing:.5px;white-space:nowrap}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.main-nav a{
+  padding:6px 10px;border-radius:var(--radius-sm);
+  font-size:14px;color:var(--text);white-space:nowrap;
+}
+.main-nav a:hover{background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:7px 12px;border:1px solid var(--border);
+  border-radius:20px;font-size:13px;background:var(--surface-2);
+  color:var(--text);transition:width .2s,border-color .2s;
+}
+.search-box input:focus{width:210px;border-color:var(--primary);outline:none;background:#fff}
+.search-box button{
+  position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  background:var(--primary);color:#fff;border:none;border-radius:20px;
+  font-size:12px;padding:4px 12px;
+}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--border);
+  border-radius:var(--radius-sm);padding:6px 10px;font-size:14px;color:var(--text);
+}
+
+/* ----- 主容器 ----- */
+.container{
+  max-width:var(--max-w);margin:0 auto;padding:0 20px;
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 260px;
+  gap:28px;
+  align-items:start;
+}
+
+/* ----- 频道左栏 ----- */
+.channel-side{
+  position:sticky;top:calc(var(--sticky-offset) + 16px);
+  padding-top:16px;
+}
+.channel-title{
+  font-size:12px;font-weight:700;color:var(--muted);
+  text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;
+  padding-left:8px;
+}
+.channel-list{list-style:none;display:flex;flex-direction:column;gap:2px}
+.channel-list a{
+  display:flex;align-items:center;gap:8px;
+  padding:9px 12px;border-radius:var(--radius-sm);
+  color:var(--text);font-size:14px;
+}
+.channel-list a:hover{background:var(--surface);color:var(--primary-dark);text-decoration:none;box-shadow:var(--shadow-sm)}
+.channel-list .dot{width:6px;height:6px;border-radius:50%;background:var(--primary);flex-shrink:0}
+
+/* ----- 主内容区 ----- */
+.main-col{min-width:0;padding-top:16px}
+
+/* ----- 首屏 ----- */
+.hero{
+  background:linear-gradient(135deg,var(--primary-dark) 0%,var(--primary) 55%,#c94f86 100%);
+  border-radius:var(--radius-lg);
+  padding:36px 32px;
+  color:#fff;
+  position:relative;
+  overflow:hidden;
+  margin-bottom:28px;
+}
+.hero::after{
+  content:"";position:absolute;right:-40px;top:-40px;
+  width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 68%);
+  pointer-events:none;
+}
+.hero h1{
+  font-size:clamp(24px,3.2vw,36px);
+  line-height:1.25;letter-spacing:.5px;margin-bottom:12px;
+  font-weight:800;
+}
+.hero p{
+  font-size:15px;line-height:1.7;max-width:640px;
+  color:rgba(255,255,255,.92);margin-bottom:20px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:10px 20px;border-radius:24px;font-size:14px;font-weight:600;
+  border:none;transition:transform .15s,box-shadow .15s;
+}
+.btn:hover{transform:translateY(-1px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#2b1e24;box-shadow:0 4px 14px rgba(230,168,23,.4)}
+.btn-primary:hover{color:#2b1e24;background:#f0b830}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-visual{
+  position:absolute;right:24px;bottom:16px;z-index:0;opacity:.85;
+}
+
+/* ----- 板块通用 ----- */
+.section{margin-bottom:36px}
+.section-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  gap:12px;margin-bottom:16px;flex-wrap:wrap;
+}
+.section-head h2{
+  font-size:20px;font-weight:800;color:var(--text);
+  display:flex;align-items:center;gap:10px;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:4px;height:20px;
+  border-radius:2px;background:var(--primary);
+}
+.section-head .more{font-size:13px;color:var(--muted);white-space:nowrap}
+.section-head .more:hover{color:var(--primary)}
+.section-lead{font-size:14px;color:var(--muted);margin-bottom:14px;max-width:720px}
+
+/* 概览正文 */
+.overview-text{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:22px 24px;font-size:14.5px;
+  line-height:1.8;color:var(--text);
+}
+.overview-text p{margin-bottom:12px}
+.overview-text p:last-child{margin-bottom:0}
+
+/* 卡片网格 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:16px;
+}
+.game-card{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:transform .15s,box-shadow .15s;
+  display:flex;flex-direction:column;
+}
+.game-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.game-card .thumb{position:relative;aspect-ratio:4/3;background:var(--surface-2)}
+.game-card .thumb img{width:100%;height:100%;object-fit:cover}
+.game-card .badge{
+  position:absolute;left:8px;top:8px;
+  background:rgba(43,30,36,.78);color:#fff;
+  font-size:11px;padding:2px 8px;border-radius:20px;
+}
+.game-card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.game-card h3{font-size:15px;font-weight:700;line-height:1.4}
+.game-card h3 a{color:var(--text)}
+.game-card h3 a:hover{color:var(--primary)}
+.game-card .desc{font-size:13px;color:var(--muted);line-height:1.6;flex:1}
+.game-card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tag{
+  font-size:11px;padding:2px 8px;border-radius:20px;
+  background:var(--primary-light);color:var(--primary-dark);
+  white-space:nowrap;
+}
+.tag.accent{background:var(--accent-soft);color:#8a6209}
+.meta{
+  display:flex;gap:12px;font-size:12px;color:var(--muted);
+  margin-top:4px;flex-wrap:wrap;
+}
+.meta strong{color:var(--primary);font-weight:700}
+
+/* 最新更新列表 */
+.update-list{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);overflow:hidden;
+}
+.update-item{
+  display:flex;gap:14px;padding:13px 18px;
+  border-bottom:1px solid var(--border);align-items:flex-start;
+}
+.update-item:last-child{border-bottom:none}
+.update-item .time{
+  font-size:12px;color:var(--muted);white-space:nowrap;
+  font-variant-numeric:tabular-nums;min-width:56px;padding-top:2px;
+}
+.update-item .info{flex:1;min-width:0}
+.update-item .info strong{font-size:14px}
+.update-item .info p{font-size:13px;color:var(--muted);margin-top:2px}
+.update-item .new-badge{
+  font-size:10px;background:var(--accent);color:#2b1e24;
+  padding:1px 6px;border-radius:10px;font-weight:700;margin-left:6px;
+}
+
+/* 分类入口 */
+.category-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));
+  gap:10px;
+}
+.category-chip{
+  display:flex;flex-direction:column;gap:2px;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:14px 14px;
+  color:var(--text);transition:border-color .15s,box-shadow .15s;
+}
+.category-chip:hover{border-color:var(--primary);box-shadow:var(--shadow-sm);text-decoration:none;color:var(--primary-dark)}
+.category-chip .cat-name{font-weight:700;font-size:14px}
+.category-chip .cat-count{font-size:12px;color:var(--muted)}
+
+/* 深度解析 */
+.deep-dive{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:26px 28px;
+  font-size:14.5px;line-height:1.85;
+}
+.deep-dive h3{
+  font-size:16px;font-weight:800;margin:20px 0 8px;
+  color:var(--primary-dark);
+}
+.deep-dive h3:first-child{margin-top:0}
+.deep-dive p{margin-bottom:10px;color:var(--text)}
+.deep-dive ul{margin:8px 0 12px 20px}
+.deep-dive li{margin-bottom:6px}
+.deep-dive .callout{
+  background:var(--accent-soft);border-left:3px solid var(--accent);
+  padding:12px 16px;border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  font-size:14px;margin:14px 0;
+}
+
+/* 体验指南步骤 */
+.steps{display:grid;gap:12px}
+.step{
+  display:flex;gap:14px;background:var(--surface);
+  border:1px solid var(--border);border-radius:var(--radius);
+  padding:16px 18px;
+}
+.step-num{
+  width:30px;height:30px;border-radius:50%;flex-shrink:0;
+  background:var(--primary);color:#fff;font-weight:800;
+  display:flex;align-items:center;justify-content:center;font-size:14px;
+}
+.step-body h4{font-size:14.5px;font-weight:700;margin-bottom:3px}
+.step-body p{font-size:13.5px;color:var(--muted)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:10px}
+.faq-item{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);overflow:hidden;
+}
+.faq-item summary{
+  padding:14px 18px;font-weight:700;font-size:14.5px;
+  cursor:pointer;list-style:none;display:flex;justify-content:space-between;
+  align-items:center;gap:10px;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-size:20px;font-weight:400;color:var(--primary);
+  flex-shrink:0;transition:transform .2s;
+}
+.faq-item[open] summary::after{content:"−"}
+.faq-item .faq-answer{padding:0 18px 16px;font-size:14px;color:var(--muted);line-height:1.75}
+
+/* 评论 */
+.comments{display:flex;flex-direction:column;gap:10px}
+.comment{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:13px 16px;
+}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;
+  background:var(--primary-light);color:var(--primary-dark);
+  font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.comment .nick{font-size:13px;font-weight:700}
+.comment .c-time{font-size:11px;color:var(--muted);margin-left:auto}
+.comment p{font-size:13.5px;color:var(--text);line-height:1.65}
+.comment .c-tag{
+  display:inline-block;font-size:11px;background:var(--surface-2);
+  color:var(--muted);padding:1px 7px;border-radius:10px;margin-top:5px;
+}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:flex;gap:14px;background:var(--surface);
+  border:1px solid var(--border);border-radius:var(--radius);
+  padding:12px 14px;align-items:flex-start;
+}
+.news-item img{
+  width:96px;height:72px;border-radius:var(--radius-sm);
+  flex-shrink:0;object-fit:cover;background:var(--surface-2);
+}
+.news-item .news-body{flex:1;min-width:0}
+.news-item h4{font-size:14px;font-weight:700;line-height:1.4;margin-bottom:3px}
+.news-item h4 a{color:var(--text)}
+.news-item h4 a:hover{color:var(--primary)}
+.news-item .news-date{font-size:11.5px;color:var(--muted);margin-bottom:2px}
+.news-item p{font-size:13px;color:var(--muted)}
+
+/* 相关推荐标签 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:8px}
+.rec-tags a{
+  font-size:13px;padding:6px 14px;border-radius:20px;
+  background:var(--surface);border:1px solid var(--border);
+  color:var(--text);transition:border-color .15s,background .15s;
+}
+.rec-tags a:hover{border-color:var(--primary);background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+
+/* 榜单 */
+.rank-list{display:flex;flex-direction:column;gap:8px}
+.rank-item{
+  display:flex;align-items:center;gap:12px;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:10px 14px;
+}
+.rank-num{
+  font-size:17px;font-weight:800;color:var(--muted);
+  width:28px;text-align:center;flex-shrink:0;font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-num{color:#c9a227}
+.rank-item:nth-child(2) .rank-num{color:#8a8a8a}
+.rank-item:nth-child(3) .rank-num{color:#b27a4a}
+.rank-item .rank-name{font-size:14px;font-weight:600;flex:1;min-width:0}
+.rank-item .rank-score{font-size:12px;color:var(--muted);white-space:nowrap}
+.rank-item .rank-trend{font-size:11px;color:var(--primary);font-weight:700}
+
+/* ----- 右辅助栏 ----- */
+.aside-col{position:sticky;top:calc(var(--sticky-offset) + 16px);padding-top:16px}
+.aside-box{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:16px 18px;margin-bottom:16px;
+}
+.aside-box h3{
+  font-size:14px;font-weight:800;margin-bottom:10px;
+  display:flex;align-items:center;gap:8px;
+}
+.aside-box h3::before{
+  content:"";width:3px;height:14px;border-radius:2px;background:var(--accent);
+}
+.aside-box .hot-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.aside-box .hot-list li{display:flex;gap:8px;font-size:13px;align-items:baseline}
+.aside-box .hot-list li .idx{
+  font-weight:800;color:var(--primary);font-size:12px;
+  min-width:18px;flex-shrink:0;
+}
+.aside-box .hot-list li a{color:var(--text);line-height:1.5}
+.aside-box .hot-list li a:hover{color:var(--primary);text-decoration:none}
+.aside-box .aside-note{font-size:12px;color:var(--muted);line-height:1.6;margin-top:8px}
+
+/* ----- 页尾 ----- */
+.site-footer{
+  background:#241a1f;color:#c9bcc2;margin-top:24px;
+  padding:40px 0 24px;font-size:13.5px;
+}
+.footer-inner{
+  max-width:var(--max-w);margin:0 auto;padding:0 20px;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;
+}
+.footer-brand .brand-name{color:#fff;font-size:17px;margin-bottom:6px}
+.footer-brand p{color:#9c8f96;font-size:13px;line-height:1.7;max-width:280px}
+.footer-col h4{color:#fff;font-size:13px;font-weight:700;margin-bottom:10px;letter-spacing:.5px}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.footer-col a{color:#b0a3aa;font-size:13px}
+.footer-col a:hover{color:#fff;text-decoration:none}
+.footer-bottom{
+  max-width:var(--max-w);margin:28px auto 0;padding:16px 20px 0;
+  border-top:1px solid #3d3037;font-size:12px;color:#8c7f86;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+
+/* ----- 无结果提示 ----- */
+.search-empty{
+  display:none;padding:14px 18px;background:var(--accent-soft);
+  border:1px solid #f0dfae;border-radius:var(--radius);
+  font-size:13.5px;color:#7a5c07;margin-bottom:16px;
+}
+
+/* ----- 滚动定位偏移 ----- */
+[id]{scroll-margin-top:calc(var(--sticky-offset) + 12px)}
+
+/* ----- 响应式 ----- */
+@media (max-width:1200px){
+  .container{grid-template-columns:170px minmax(0,1fr);gap:24px}
+  .aside-col{display:none}
+}
+@media (max-width:1024px){
+  .container{grid-template-columns:minmax(0,1fr);gap:0}
+  .channel-side{
+    position:static;padding-top:12px;
+    margin-bottom:8px;
+  }
+  .channel-list{
+    flex-direction:row;flex-wrap:wrap;gap:6px;
+  }
+  .channel-list a{
+    background:var(--surface);border:1px solid var(--border);
+    padding:6px 12px;font-size:13px;
+  }
+  .channel-list .dot{display:none}
+  .channel-title{padding-left:2px;margin-bottom:8px}
+  .main-col{padding-top:0}
+  .footer-inner{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media (max-width:740px){
+  :root{--header-h:56px;--notice-h:34px}
+  .container{padding:0 14px}
+  .header-inner{padding:0 14px;gap:12px}
+  .main-nav{display:none}
+  .main-nav.open{
+    display:flex;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--border);
+    padding:10px 14px;box-shadow:var(--shadow-md);flex-direction:column;
+    align-items:stretch;gap:2px;z-index:50;
+  }
+  .main-nav.open a{padding:10px 12px}
+  .menu-toggle{display:inline-block}
+  .search-box input{width:130px}
+  .search-box input:focus{width:160px}
+  .hero{padding:26px 20px}
+  .hero-visual{display:none}
+  .hero h1{font-size:23px}
+  .hero p{font-size:14px}
+  .footer-inner{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:6px}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .news-item img{width:72px;height:56px}
+  .deep-dive{padding:18px 16px}
+  .overview-text{padding:16px 16px}
+}
+@media (max-width:420px){
+  .card-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .category-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar" role="region" aria-label="站点公告">
+  <div class="notice-inner">
+    <span class="notice-badge">更新</span>
+    <span class="notice-text">本周新增 12 条斗地主残局破解档案，<a href="#latest-updates">「残局挑战·第 47 期」</a>已上线，牌局攻略同步更新。</span>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="美女斗地主胱衣破解版 首页">
+      <svg class="brand-logo" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="10" fill="#9b2c5d"/>
+        <path d="M20 9c-2.8 0-5 2.2-5 5 0 1.6.8 3 2 3.9L13 24h14l-4-6.1c1.2-.9 2-2.3 2-3.9 0-2.8-2.2-5-5-5z" fill="#f5e6ee"/>
+        <circle cx="15" cy="29" r="2.4" fill="#e6a817"/>
+        <circle cx="25" cy="29" r="2.4" fill="#e6a817"/>
+      </svg>
+      <span class="brand-name">美女斗地主胱衣破解版</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#featured">精选牌局</a>
+      <a href="#latest-updates">最新动态</a>
+      <a href="#categories">分类入口</a>
+      <a href="#deep-dive">深度解析</a>
+      <a href="#guide">体验指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">玩家评论</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box" role="search">
+        <input type="search" id="siteSearch" placeholder="搜索牌局、残局、角色…" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<!-- 主体三栏 -->
+<div class="container" id="top">
+
+  <!-- 左频道索引 -->
+  <aside class="channel-side" aria-label="频道索引">
+    <div class="channel-title">频道索引</div>
+    <ul class="channel-list">
+      <li><a href="#featured"><span class="dot"></span>经典对局</a></li>
+      <li><a href="#latest-updates"><span class="dot"></span>残局挑战</a></li>
+      <li><a href="#categories"><span class="dot"></span>角色牌局</a></li>
+      <li><a href="#deep-dive"><span class="dot"></span>出牌策略</a></li>
+      <li><a href="#rank"><span class="dot"></span>牌型规则</a></li>
+      <li><a href="#news"><span class="dot"></span>版本动态</a></li>
+      <li><a href="#guide"><span class="dot"></span>新手入门</a></li>
+      <li><a href="#comments"><span class="dot"></span>社区讨论</a></li>
+      <li><a href="#faq"><span class="dot"></span>常见问题</a></li>
+      <li><a href="#recommend"><span class="dot"></span>延伸推荐</a></li>
+    </ul>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main-col">
+
+    <!-- 首屏 -->
+    <section class="hero" aria-label="首屏介绍">
+      <h1>美女斗地主胱衣破解版</h1>
+      <p>聚焦斗地主残局破解、美女角色牌局与出牌策略的垂直内容站。收录经典对局拆解、残局挑战档案、牌型规则说明与社区实战讨论，帮助棋牌爱好者看清每一步出牌逻辑。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#featured">浏览精选牌局</a>
+        <a class="btn btn-ghost" href="#latest-updates">查看残局更新</a>
+      </div>
+      <svg class="hero-visual" width="150" height="150" viewBox="0 0 150 150" fill="none" aria-hidden="true">
+        <rect x="18" y="30" width="52" height="76" rx="8" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.4)" transform="rotate(-12 18 30)"/>
+        <rect x="52" y="24" width="52" height="76" rx="8" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.5)" transform="rotate(4 52 24)"/>
+        <text x="72" y="62" font-size="20" font-weight="800" fill="#ffe9b0" transform="rotate(4 72 62)">A</text>
+        <circle cx="102" cy="104" r="22" fill="#e6a817" opacity=".9"/>
+        <text x="94" y="112" font-size="18" font-weight="800" fill="#6f1d42">J</text>
+      </svg>
+    </section>
+
+    <!-- 1. 主题领域概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <h2>斗地主残局与美女角色牌局概览</h2>
+      </div>
+      <div class="overview-text">
+        <p>斗地主残局破解，指的是在牌局进入特定阶段后，根据已知手牌、出牌顺序和剩余牌型，反推最优出牌路径的一种玩法方向。它和随机匹配的休闲对局不同，残局通常有固定牌面、固定规则和唯一或少数解，更接近棋类题目的推演训练。</p>
+        <p>美女斗地主胱衣破解版所覆盖的内容，主要分为几个方向：一是经典残局档案，按牌型难度分为入门、进阶、大师三级；二是美女角色牌局，围绕特定角色皮肤与对局场景展开的牌局记录；三是出牌策略拆解，包括拆牌时机、记牌方法和农民配合；四是版本动态，跟踪牌型规则调整与新增残局包。</p>
+        <p>当前值得关注的具体内容包括「残局挑战·第 47 期」的三炸弹残局、「美人关·双王对四二」角色局，以及新版本中“四带二”牌型在残局里的判定变化。这些条目都配有逐步出牌记录，适合对照练习。</p>
+      </div>
+    </section>
+
+    <!-- 2. 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="section-head">
+        <h2>精选牌局与残局档案</h2>
+        <a class="more" href="#latest-updates">更多更新 →</a>
+      </div>
+      <div class="card-grid" id="featuredGrid">
+        <article class="game-card" data-search="残局挑战 三炸弹 第47期 斗地主">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doudizhu-canju47/400/300" width="400" height="300" loading="lazy" alt="残局挑战第47期三炸弹牌面">
+            <span class="badge">残局</span>
+          </div>
+          <div class="body">
+            <h3><a href="#featured">残局挑战·第 47 期：三炸弹对四二</a></h3>
+            <p class="desc">地主手持三炸弹与单四，农民一方双王加对二。关键在于先拆炸弹诱出双王，还是保留炸弹压对二。附 9 步出牌记录。</p>
+            <div class="tags"><span class="tag">残局破解</span><span class="tag accent">大师级</span><span class="tag">三炸弹</span></div>
+            <div class="meta"><span>难度 <strong>4.8</strong></span><span>解出率 31%</span></div>
+          </div>
+        </article>
+
+        <article class="game-card" data-search="美人关 双王 角色局 美女斗地主">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meirenguan-dw/400/300" width="400" height="300" loading="lazy" alt="美人关双王对四二角色牌局">
+            <span class="badge">角色局</span>
+          </div>
+          <div class="body">
+            <h3><a href="#featured">美人关·双王对四二</a></h3>
+            <p class="desc">以“青鸾”角色皮肤为背景的经典牌局复盘。地主双王在手却被对二卡住节奏，拆牌顺序差一步就会翻盘。</p>
+            <div class="tags"><span class="tag">美女角色</span><span class="tag accent">名局复盘</span></div>
+            <div class="meta"><span>回合 <strong>14</strong></span><span>胜率反转 62%</span></div>
+          </div>
+        </article>
+
+        <article class="game-card" data-search="四带二 牌型规则 残局判定 新版本">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/sidai-er2026/400/300" width="400" height="300" loading="lazy" alt="四带二牌型规则残局判定示意">
+            <span class="badge">规则</span>
+          </div>
+          <div class="body">
+            <h3><a href="#featured">四带二在残局里的判定变化</a></h3>
+            <p class="desc">新版本调整了“四带二”在残局模式中的比较方式，带牌不再参与大小判定。三条常见误判对照说明。</p>
+            <div class="tags"><span class="tag">牌型规则</span><span class="tag">版本变动</span></div>
+            <div class="meta"><span>更新 <strong>11月</strong></span><span>影响 8 个残局</span></div>
+          </div>
+        </article>
+
+        <article class="game-card" data-search="记牌方法 出牌策略 农民配合">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/jipai-fangfa/400/300" width="400" height="300" loading="lazy" alt="记牌方法与出牌策略示意">
+            <span class="badge">策略</span>
+          </div>
+          <div class="body">
+            <h3><a href="#featured">记牌三阶法：从记大牌到记断张</a></h3>
+            <p class="desc">把记牌拆成“记 2 和王”“记断张”“记剩余牌型”三个阶段，每个阶段配一个实战牌例，适合刚接触残局的玩家。</p>
+            <div class="tags"><span class="tag">出牌策略</span><span class="tag accent">入门友好</span></div>
+            <div class="meta"><span>阅读 <strong>6 分钟</strong></span><span>收藏 1.2k</span></div>
+          </div>
+        </article>
+
+        <article class="game-card" data-search="农民配合 双下 换牌 残局">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/nongmin-peihe/400/300" width="400" height="300" loading="lazy" alt="农民配合双下换牌残局">
+            <span class="badge">配合</span>
+          </div>
+          <div class="body">
+            <h3><a href="#featured">农民双下：换牌还是堵牌</a></h3>
+            <p class="desc">残局中农民一方常出现“双下”局面，什么时候用单牌换出地主大牌，什么时候直接堵死，用两组牌面对比说明。</p>
+            <div class="tags"><span class="tag">农民配合</span><span class="tag">双下</span></div>
+            <div class="meta"><span>难度 <strong>3.6</strong></span><span>解出率 58%</span></div>
+          </div>
+        </article>
+
+        <article class="game-card" data-search="顺子 拆牌时机 残局破解 进阶">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shanzi-chaipai/400/300" width="400" height="300" loading="lazy" alt="顺子拆牌时机残局进阶">
+            <span class="badge">进阶</span>
+          </div>
+          <div class="body">
+            <h3><a href="#featured">顺子拆不拆：三个判断信号</a></h3>
+            <p class="desc">长顺子看起来漂亮，但在残局里常常必须拆开。信号一：对手只剩单牌；信号二：你的对子更值钱；信号三：需要抢出牌权。</p>
+            <div class="tags"><span class="tag">顺子</span><span class="tag accent">拆牌时机</span></div>
+            <div class="meta"><span>难度 <strong>4.1</strong></span><span>案例 5 组</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. 最新更新 -->
+    <section class="section" id="latest-updates">
+      <div class="section-head">
+        <h2>最新更新与残局动态</h2>
+        <span class="more">每日 10:00 更新</span>
+      </div>
+      <div class="update-list">
+        <div class="update-item">
+          <span class="time">今日</span>
+          <div class="info"><strong>残局挑战·第 47 期上线<span class="new-badge">新</span></strong><p>三炸弹对四二，附 9 步标准解与 2 种变体走法。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="time">今日</span>
+          <div class="info"><strong>“青鸾”角色牌局新增 3 场</strong><p>包含双王对二、单顺压死、四带二反打三个场景。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="time">昨日</span>
+          <div class="info"><strong>四带二判定规则说明更新</strong><p>补充新版本中带牌不参与比较的边界案例。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="time">昨日</span>
+          <div class="info"><strong>大师级残局解出率周榜刷新</strong><p>本周最高解出率 41%，最低 18%，共 12 个残局入榜。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="time">11-27</span>
+          <div class="info"><strong>记牌三阶法实战牌例扩充</strong><p>新增“断张判断”与“剩余牌型反推”两个小节。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="time">11-26</span>
+          <div class="info"><strong>农民配合专题新增双下换牌案例</strong><p>用两组完整牌面对比换牌与堵牌的收益差。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="time">11-25</span>
+          <div class="info"><strong>残局包“霜月”上线</strong><p>共 18 个新残局，难度从入门到大师均匀分布。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="time">11-24</span>
+          <div class="info"><strong>社区热门讨论：拆炸弹的时机</strong><p>玩家围绕“先拆还是后拆”展开 200 余条讨论。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="categories">
+      <div class="section-head">
+        <h2>按类型浏览牌局与残局</h2>
+      </div>
+      <div class="category-grid">
+        <a class="category-chip" href="#featured"><span class="cat-name">残局破解</span><span class="cat-count">47 个档案</span></a>
+        <a class="category-chip" href="#featured"><span class="cat-name">美女角色牌局</span><span class="cat-count">23 组</span></a>
+        <a class="category-chip" href="#featured"><span class="cat-name">经典对局复盘</span><span class="cat-count">18 篇</span></a>
+        <a class="category-chip" href="#deep-dive"><span class="cat-name">出牌策略</span><span class="cat-count">31 条</span></a>
+        <a class="category-chip" href="#rank"><span class="cat-name">牌型规则</span><span class="cat-count">12 类</span></a>
+        <a class="category-chip" href="#guide"><span class="cat-name">新手入门</span><span class="cat-count">9 篇</span></a>
+        <a class="category-chip" href="#news"><span class="cat-name">版本动态</span><span class="cat-count">每周更新</span></a>
+        <a class="category-chip" href="#comments"><span class="cat-name">社区讨论</span><span class="cat-count">1.4k 帖</span></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section" id="deep-dive">
+      <div class="section-head">
+        <h2>深度解析：残局破解的三种判断维度</h2>
+      </div>
+      <div class="deep-dive">
+        <h3>维度一：剩余大牌的数量与分布</h3>
+        <p>残局破解的第一步，永远是把“王、2、A”这三类大牌数清楚。不是简单数总数，而是判断它们分布在谁手里。例如地主手里有双王但只有一张 2，农民一方各有两张 2，这种分布决定了地主不能先出小单牌，必须用双王逼出对二。</p>
+        <p>一个常用的判断方法是：把已知大牌减去已经打出的，剩下的就是“潜在威胁牌”。威胁牌越多，越需要提前拆牌，而不是攒到最后。</p>
+
+        <h3>维度二：出牌权的价值变化</h3>
+        <p>出牌权在残局里的价值不是恒定的。手牌越少，出牌权越值钱；手牌越多，出牌权越可以用小牌去换。判断标准可以简化成一句话：<strong>你需要的轮次越少，出牌权越值得抢。</strong></p>
+        <ul>
+          <li>手里剩 3 张以内且能一次走完：出牌权价值最高，必要时用炸弹抢。</li>
+          <li>手里剩 6 张以上且牌型分散：出牌权价值中等，用单牌换更划算。</li>
+          <li>手里全是单牌且没有大牌：出牌权价值最低，优先保留防守牌。</li>
+        </ul>
+
+        <h3>维度三：牌型完整度与拆牌成本</h3>
+        <p>顺子、连对、飞机这些复合牌型，在残局里经常面临“拆还是不拆”的问题。拆牌成本的计算方式是：拆开之后，你多花了几个轮次。如果一个长顺子拆开后会多出两个轮次，而对手只剩一张牌，那这个拆牌成本就太高了。</p>
+        <div class="callout">实战提示：在「残局挑战·第 47 期」里，地主如果先拆炸弹，会多出两个轮次，但能逼出双王；不拆则少两个轮次，却会被对二卡死。这就是拆牌成本和出牌权之间的权衡。</div>
+        <p>把这三个维度按顺序过一遍，大多数残局的解法方向就基本清晰了。剩下的就是具体的出牌顺序微调。</p>
+      </div>
+    </section>
+
+    <!-- 6. 体验指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <h2>残局体验路径：从哪一类开始看</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h4>先看“入门级”残局，建立牌型直觉</h4>
+            <p>入门级残局通常只涉及单牌、对子、三张的比较，不涉及炸弹和飞机。先看 5—8 个入门档案，能快速建立“什么牌该压、什么牌该放”的直觉。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h4>再读规则说明，理解比较逻辑</h4>
+            <p>牌型大小不是死记硬背，而是理解“同类型比大小、不同类型不比大小、炸弹压一切”这三条。四带二的新判定变化尤其值得单独看一遍。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h4>进阶到“拆牌时机”类内容</h4>
+            <p>当你能看懂入门残局的每一步之后，再看出牌策略里的拆牌时机。这类内容的信息密度更高，需要带着具体牌面去读。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h4>最后挑战大师级残局，对照解出率</h4>
+            <p>大师级残局的解出率通常在 20%—40% 之间。先自己推一遍，再对照标准解，重点看差异出在哪一步，而不是只看结果。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <h2>常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>残局挑战一般多久更新一期？</summary>
+          <div class="faq-answer">目前残局挑战按周更新，每周四发布新一期，遇到版本大更新时会追加一期特别版。每期包含一个主残局和两个变体走法，历史期数保留在档案中可回看。</div>
+        </details>
+        <details class="faq-item">
+          <summary>美女角色牌局和普通对局有什么区别？</summary>
+          <div class="faq-answer">美女角色牌局是在特定角色皮肤和场景下记录的对局，牌面是真实对局，但会额外标注角色技能或场景规则带来的影响。普通对局更侧重牌型本身，角色牌局更侧重角色与牌局的配合。</div>
+        </details>
+        <details class="faq-item">
+          <summary>第一次接触残局破解，从哪个条目开始看比较好？</summary>
+          <div class="faq-answer">建议从「记牌三阶法」和入门级残局档案开始。先建立记牌习惯，再看 5—8 个入门残局，最后读「顺子拆不拆：三个判断信号」这类进阶内容，路径比较顺。</div>
+        </details>
+        <details class="faq-item">
+          <summary>四带二在残局里的判定和普通对局一样吗？</summary>
+          <div class="faq-answer">不完全一样。新版本中，残局模式的四带二在比较时，带牌不参与大小判定，只看四张主牌。普通对局中部分场景仍按旧规则。具体可查看牌型规则分类下的对照说明。</div>
+        </details>
+        <details class="faq-item">
+          <summary>残局的解出率是怎么统计的？</summary>
+          <div class="faq-answer">解出率是社区玩家提交标准解的比例，统计周期为残局上线后 7 天。解出率越低，通常意味着拆牌或出牌顺序的判断越反直觉。</div>
+        </details>
+        <details class="faq-item">
+          <summary>农民配合里“双下”为什么容易出错？</summary>
+          <div class="faq-answer">双下时两名农民都需要决定是换牌还是堵牌，信息不对称导致判断容易偏差。常见错误是两人同时选择换牌，结果让地主用一张小牌换走两张大牌。具体案例可看农民配合专题。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. 用户评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <h2>玩家评论</h2>
+      </div>
+      <div class="comments">
+        <div class="comment"><div class="comment-head"><span class="avatar">牌</span><span class="nick">青鸾听雨</span><span class="c-time">11-28</span></div><p>第 47 期那个三炸弹残局我推了半小时，最后发现关键不是拆炸弹，是先出单四。思路完全被带偏了。</p><span class="c-tag">残局挑战</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">斗</span><span class="nick">农民老张</span><span class="c-time">11-28</span></div><p>农民双下那篇写得很实在，我和搭档经常同时换牌，结果被地主一张 2 换两张。看完才知道要先约定谁堵谁换。</p><span class="c-tag">农民配合</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">地</span><span class="nick">地主专业户</span><span class="c-time">11-27</span></div><p>四带二判定变化那个说明挺清楚的，之前一直以为带牌也算大小，怪不得总输在残局最后一步。</p><span class="c-tag">牌型规则</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">残</span><span class="nick">残局小透明</span><span class="c-time">11-27</span></div><p>记牌三阶法对新手很友好。我之前只会记王和 2，现在开始尝试记断张，胜率确实有提升。</p><span class="c-tag">出牌策略</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">美</span><span class="nick">美人关阿离</span><span class="c-time">11-26</span></div><p>青鸾角色牌局那几场好看，牌面本身不复杂，但角色皮肤和场景一配，代入感强很多。</p><span class="c-tag">美女角色</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">顺</span><span class="nick">顺子拆不拆</span><span class="c-time">11-26</span></div><p>三个判断信号总结得不错，尤其“对手只剩单牌”那条，实战里经常遇到，拆了反而赢。</p><span class="c-tag">顺子</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">炸</span><span class="nick">炸弹别乱扔</span><span class="c-time">11-25</span></div><p>大师级残局解出率 31% 我信了，自己试了三次都没对，最后看解才发现第一步就错。</p><span class="c-tag">残局破解</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">霜</span><span class="nick">霜月牌客</span><span class="c-time">11-25</span></div><p>霜月残局包难度分布挺均匀的，入门几个能很快解出来，不至于一上来就劝退。</p><span class="c-tag">残局包</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">记</span><span class="nick">记牌困难户</span><span class="c-time">11-24</span></div><p>断张判断还是有点难，尤其是牌多的时候。希望能多来点带牌面的例子。</p><span class="c-tag">记牌方法</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">经</span><span class="nick">经典局收藏家</span><span class="c-time">11-24</span></div><p>经典对局复盘那个分类里的牌局质量不错，比单纯看直播回放更有收获，能暂停下来想。</p><span class="c-tag">经典对局</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">新</span><span class="nick">新手一枚</span><span class="c-time">11-23</span></div><p>从入门看到现在，感觉最有用的还是先理解比较逻辑，后面看残局就没那么懵了。</p><span class="c-tag">新手入门</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">版</span><span class="nick">版本观察员</span><span class="c-time">11-23</span></div><p>四带二调整之后确实有几个残局的解法变了，站里更新还算及时，这点可以。</p><span class="c-tag">版本动态</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">双</span><span class="nick">双王在手</span><span class="c-time">11-22</span></div><p>双王对四二那局有意思，双王在手反而不能先出，和直觉反着来。</p><span class="c-tag">角色牌局</span></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">出</span><span class="nick">出牌权优先</span><span class="c-time">11-22</span></div><p>出牌权价值那一段写得挺透，以前只知道抢出牌权，没想过不同阶段价值不一样。</p><span class="c-tag">深度解析</span></div>
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <h2>相关资讯</h2>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-canju47/600/400" width="600" height="400" loading="lazy" alt="残局挑战第47期上线资讯配图">
+          <div class="news-body">
+            <div class="news-date">2026-11-28</div>
+            <h4><a href="#news">残局挑战·第 47 期上线，三炸弹对四二成焦点</a></h4>
+            <p>本期残局解出率首日仅 31%，社区讨论集中在“先拆炸弹还是先出单四”。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-sidai/600/400" width="600" height="400" loading="lazy" alt="四带二判定规则调整资讯配图">
+          <div class="news-body">
+            <div class="news-date">2026-11-27</div>
+            <h4><a href="#news">四带二判定调整落地，8 个残局受影响</a></h4>
+            <p>新版本中残局模式的带牌不再参与比较，站内已同步更新对照说明。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-shuangyue/600/400" width="600" height="400" loading="lazy" alt="霜月残局包上线资讯配图">
+          <div class="news-body">
+            <div class="news-date">2026-11-25</div>
+            <h4><a href="#news">“霜月”残局包上线，18 个新残局覆盖三级难度</a></h4>
+            <p>入门至大师均匀分布，其中 4 个大师级残局涉及飞机拆牌判断。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-qingluan/600/400" width="600" height="400" loading="lazy" alt="青鸾角色牌局新增资讯配图">
+          <div class="news-body">
+            <div class="news-date">2026-11-24</div>
+            <h4><a href="#news">青鸾角色牌局新增 3 场，双王对二场景收录</a></h4>
+            <p>新增牌局均附角色技能说明，方便对照普通对局的差异。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-jiechulv/600/400" width="600" height="400" loading="lazy" alt="大师级残局解出率周榜资讯配图">
+          <div class="news-body">
+            <div class="news-date">2026-11-23</div>
+            <h4><a href="#news">大师级残局解出率周榜刷新，最高 41%</a></h4>
+            <p>本周 12 个残局入榜，最低解出率 18%，集中在多炸弹组合牌型。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-shequ/600/400" width="600" height="400" loading="lazy" alt="社区拆炸弹时机讨论资讯配图">
+          <div class="news-body">
+            <div class="news-date">2026-11-22</div>
+            <h4><a href="#news">社区讨论：拆炸弹的时机到底怎么判断</a></h4>
+            <p>玩家围绕“先拆还是后拆”展开 200 余条讨论，多数认为要看剩余轮次。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="section" id="recommend">
+      <div class="section-head">
+        <h2>延伸推荐方向</h2>
+      </div>
+      <div class="rec-tags">
+        <a href="#featured">双王对二残局</a>
+        <a href="#deep-dive">拆炸弹时机</a>
+        <a href="#featured">飞机拆牌判断</a>
+        <a href="#guide">新手记牌路径</a>
+        <a href="#rank">四带二规则</a>
+        <a href="#featured">顺子拆不拆</a>
+        <a href="#comments">农民双下配合</a>
+        <a href="#latest-updates">霜月残局包</a>
+      </div>
+    </section>
+
+    <!-- 11. 补充板块：热门榜单 -->
+    <section class="section" id="rank">
+      <div class="section-head">
+        <h2>本周残局解出率榜单</h2>
+        <span class="more">按解出率排序</span>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item"><span class="rank-num">1</span><span class="rank-name">入门·单顺压死残局</span><span class="rank-score">解出率 74%</span><span class="rank-trend">↑ 3</span></div>
+        <div class="rank-item"><span class="rank-num">2</span><span class="rank-name">进阶·对二卡双王</span><span class="rank-score">解出率 58%</span><span class="rank-trend">—</span></div>
+        <div class="rank-item"><span class="rank-num">3</span><span class="rank-name">进阶·四带二反打</span><span class="rank-score">解出率 49%</span><span class="rank-trend">↑ 1</span></div>
+        <div class="rank-item"><span class="rank-num">4</span><span class="rank-name">大师·三炸弹对四二</span><span class="rank-score">解出率 31%</span><span class="rank-trend">新</span></div>
+        <div class="rank-item"><span class="rank-num">5</span><span class="rank-name">大师·飞机拆牌</span><span class="rank-score">解出率 22%</span><span class="rank-trend">↓ 2</span></div>
+        <div class="rank-item"><span class="rank-num">6</span><span class="rank-name">大师·全单牌防守</span><span class="rank-score">解出率 18%</span><span class="rank-trend">新</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="aside-col" aria-label="辅助信息">
+    <div class="aside-box">
+      <h3>热门残局速览</h3>
+      <ul class="hot-list">
+        <li><span class="idx">1</span><a href="#featured">三炸弹对四二</a></li>
+        <li><span class="idx">2</span><a href="#featured">双王对四二</a></li>
+        <li><span class="idx">3</span><a href="#featured">顺子拆不拆</a></li>
+        <li><span class="idx">4</span><a href="#featured">农民双下换牌</a></li>
+        <li><span class="idx">5</span><a href="#featured">四带二判定变化</a></li>
+        <li><span class="idx">6</span><a href="#featured">记牌三阶法</a></li>
+      </ul>
+    </div>
+    <div class="aside-box">
+      <h3>更新日历</h3>
+      <p class="aside-note">残局挑战每周四更新；角色牌局不定期追加；牌型规则说明随版本同步调整。最近一次更新：2026-11-28。</p>
+    </div>
+    <div class="aside-box">
+      <h3>社区数据</h3>
+      <p class="aside-note">累计残局档案 47 个 · 角色牌局 23 组 · 策略条目 31 条 · 社区讨论 1.4k 帖。</p>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-name">美女斗地主胱衣破解版</div>
+      <p>斗地主残局破解与美女角色牌局的内容站点，聚焦出牌策略、牌型规则与社区实战讨论。</p>
+    </div>
+    <div class="footer-col">
+      <h4>内容频道</h4>
+      <ul>
+        <li><a href="#featured">经典对局</a></li>
+        <li><a href="#latest-updates">残局挑战</a></li>
+        <li><a href="#categories">角色牌局</a></li>
+        <li><a href="#deep-dive">出牌策略</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>规则与入门</h4>
+      <ul>
+        <li><a href="#rank">牌型规则</a></li>
+        <li><a href="#guide">新手入门</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">版本动态</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>社区</h4>
+      <ul>
+        <li><a href="#comments">玩家评论</a></li>
+        <li><a href="#recommend">延伸推荐</a></li>
+        <li><a href="#overview">领域概览</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 美女斗地主胱衣破解版 · 内容仅供棋牌爱好者交流参考</span>
+    <span>页面数据为示例条目，不构成任何游戏内指引</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端菜单切换 */
+  var menuToggle = document.getElementById("menuToggle");
+  var mainNav = document.getElementById("mainNav");
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener("click", function(){
+      var open = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    mainNav.addEventListener("click", function(e){
+      if(e.target.tagName === "A"){
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  /* 本地搜索：筛选精选卡片 */
+  var searchInput = document.getElementById("siteSearch");
+  var searchBtn = document.getElementById("searchBtn");
+  var grid = document.getElementById("featuredGrid");
+  var emptyTip = document.createElement("div");
+  emptyTip.className = "search-empty";
+  emptyTip.textContent = "没有找到匹配的牌局或残局条目，试试“残局”“四带二”“双王”等关键词。";
+  emptyTip.style.display = "none";
+  if(grid && grid.parentNode){
+    grid.parentNode.insertBefore(emptyTip, grid);
+  }
+
+  function doSearch(){
+    if(!grid) return;
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var cards = grid.querySelectorAll(".game-card");
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute("data-search") || "") + " " + card.textContent;
+      text = text.toLowerCase();
+      if(!q || text.indexOf(q) !== -1){
+        card.style.display = "";
+        visible++;
+      }else{
+        card.style.display = "none";
+      }
+    });
+    emptyTip.style.display = visible === 0 ? "block" : "none";
+  }
+
+  if(searchBtn){
+    searchBtn.addEventListener("click", doSearch);
+  }
+  if(searchInput){
+    searchInput.addEventListener("keydown", function(e){
+      if(e.key === "Enter"){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener("input", function(){
+      if(searchInput.value === ""){ doSearch(); }
+    });
+  }
+})();
+</script>
+
+</body>
+  </html>
